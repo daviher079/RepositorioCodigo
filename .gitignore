@@ -26,3 +26,6 @@ graph.json
 
 # datos muertos: los genera un script fuera del flujo
 Unisport-FutbolDataAcademy/ScoutingDashboard/dataset_extremos_contextualizados.csv
+
+# Trading es personal y vive en ~/Desktop/Mis Cosas/Trading (repo local sin remoto). Este repo es público.
+Trading/
