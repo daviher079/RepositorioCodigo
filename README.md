@@ -75,7 +75,7 @@ Análisis de la posición de extremo en Segunda División española: extracción
 | ![Comparativa entre jugadores](assets/scouting_2026_08_comparativa.png) | ![Estadísticas del jugador: valor bruto y por 90](assets/scouting_2026_08_estadisticas.png) |
 | ![Recomendaciones: los mejores de la categoría y las oportunidades](assets/scouting_2026_08_recomendaciones.png) | ![Informe del jugador en modal](assets/scouting_2026_08_informe.png) |
 
-> 🔗 <a href="https://scouting.davidvh.com" target="_blank">Ver dashboard en vivo</a>
+> 🔗 <a href="https://scouting.davidvh.com" target="_blank">Ver dashboard en vivo</a> · <a href="https://github.com/daviher079/scouting-dashboard-extremos" target="_blank">Código en su repositorio</a>
 
 ---
 
