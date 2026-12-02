@@ -25,3 +25,12 @@ graph.json
 
 # Trading es personal y vive en ~/Desktop/Mis Cosas/Trading (repo local sin remoto). Este repo es público.
 Trading/
+
+# Credenciales (bases de datos, APIs): nunca a GitHub — este repo es PÚBLICO
+secrets.toml
+.streamlit/secrets.toml
+.env
+.env.*
+
+# subidasNeon: scripts de carga a Neon y sus datos — SIEMPRE EN LOCAL, prohibido a GitHub (David, 02/12)
+subidasNeon/
