@@ -4,7 +4,7 @@ Scripts y pipelines de análisis de datos aplicados al fútbol. Desarrollados du
 
 ## Tecnologías
 
-Python · Streamlit · Docker · Power BI · pandas · matplotlib · mplsoccer · statsbombpy · scikit-learn · Playwright · NumPy · SciPy
+Python · Streamlit · Docker · Power BI · pandas · matplotlib · seaborn · mplsoccer · statsbombpy · scikit-learn · Playwright · NumPy · SciPy · PostgreSQL (Neon) · SQLAlchemy
 
 ---
 
@@ -76,6 +76,32 @@ Análisis de la posición de extremo en Segunda División española: extracción
 | ![Recomendaciones: los mejores de la categoría y las oportunidades](assets/scouting_2026_08_recomendaciones.png) | ![Informe del jugador en modal](assets/scouting_2026_08_informe.png) |
 
 > 🔗 <a href="https://davidvh-scouting.streamlit.app" target="_blank">Ver dashboard en vivo</a> · <a href="https://github.com/daviher079/scouting-dashboard-extremos" target="_blank">Código en su repositorio</a>
+
+---
+
+### Análisis de Rival Euro 2024
+
+App de Streamlit para preparar un partido contra una selección de la Euro 2024. Los eventos de StatsBomb pasan por un pipeline que calcula las métricas de cada jugador y se sirven desde una base de datos PostgreSQL en la nube (Neon). Tres secciones: **Rival** (por dónde ataca en el último tercio, desde dónde tira y dónde presiona y recupera), **Scout** (cinco preguntas sobre sus jugadores, con el valor por 90 y el percentil contra los titulares de toda la Euro) y **Presión** (cuánto cae su acierto en el pase cuando le aprietan y en qué zonas pierde el balón). Desplegada en Streamlit Community Cloud.
+
+| | |
+|---|---|
+| ![Rival: último tercio, mapa de tiros y presión](assets/euro2024_rival.png) | ![Scout: ¿quién nos puede hacer gol?](assets/euro2024_scout.png) |
+| ![Presión: pases con y sin presión y zonas de pérdida](assets/euro2024_presion.png) | |
+
+> 🔗 <a href="https://euro2024-estudio-rival.streamlit.app/" target="_blank">Ver app en vivo</a> · <a href="https://github.com/daviher079/euro2024-analisis-rival" target="_blank">Código en su repositorio</a>
+
+---
+
+### Gestión de un Club de Fútbol Base (Power BI)
+
+Espacio privado de gestión para un club de base con dos equipos (juvenil y senior) y 47 jugadores. Cinco tablas en Google Sheets conectadas a Power BI en un modelo en estrella, 12 medidas DAX y cuatro páginas: **Inicio**, **Finanzas** (recaudado, pendiente de cobro y cuota por minuto jugado), **Deportiva** (filtro por equipo y jugador, contribución goleadora y botón de marcadores tabla ↔ dispersión) y **Lesiones** (mapa del cuerpo con Synoptic Panel). Actualización programada desde Google Sheets. **La imagen es la del San Lorenzo; los jugadores y todos los datos son inventados.**
+
+| | |
+|---|---|
+| <a href="https://app.powerbi.com/view?r=eyJrIjoiZTg0YjFhYjUtNmE5OC00ZmQ4LTk4ZGEtZmNmYzU1OGYxM2JjIiwidCI6IjMxNTI1NWE3LTk2NDMtNDYyYy04MGRkLTRjODk1NTgwZDg0NSIsImMiOjh9" target="_blank"><img src="assets/powerbi_club_inicio.png" alt="Inicio"></a> | <a href="https://app.powerbi.com/view?r=eyJrIjoiZTg0YjFhYjUtNmE5OC00ZmQ4LTk4ZGEtZmNmYzU1OGYxM2JjIiwidCI6IjMxNTI1NWE3LTk2NDMtNDYyYy04MGRkLTRjODk1NTgwZDg0NSIsImMiOjh9" target="_blank"><img src="assets/powerbi_club_finanzas.png" alt="Finanzas"></a> |
+| <a href="https://app.powerbi.com/view?r=eyJrIjoiZTg0YjFhYjUtNmE5OC00ZmQ4LTk4ZGEtZmNmYzU1OGYxM2JjIiwidCI6IjMxNTI1NWE3LTk2NDMtNDYyYy04MGRkLTRjODk1NTgwZDg0NSIsImMiOjh9" target="_blank"><img src="assets/powerbi_club_deportiva.png" alt="Deportiva"></a> | <a href="https://app.powerbi.com/view?r=eyJrIjoiZTg0YjFhYjUtNmE5OC00ZmQ4LTk4ZGEtZmNmYzU1OGYxM2JjIiwidCI6IjMxNTI1NWE3LTk2NDMtNDYyYy04MGRkLTRjODk1NTgwZDg0NSIsImMiOjh9" target="_blank"><img src="assets/powerbi_club_lesiones.png" alt="Lesiones"></a> |
+
+> 🔗 <a href="https://app.powerbi.com/view?r=eyJrIjoiZTg0YjFhYjUtNmE5OC00ZmQ4LTk4ZGEtZmNmYzU1OGYxM2JjIiwidCI6IjMxNTI1NWE3LTk2NDMtNDYyYy04MGRkLTRjODk1NTgwZDg0NSIsImMiOjh9" target="_blank">Ver informe completo</a>
 
 ---
 
